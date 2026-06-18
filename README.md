@@ -27,23 +27,11 @@ The aim is to compare character documents across training, validation, and test 
 ├── .gitignore
 ├── notebooks/
 │   └── distributional_semantics_character_similarity.ipynb
-├── docs/
-│   └── project_report.md
-└── data/
-    └── README.md
+└──  report/
+   └── project_report.md
+
 ```
 
-## Data Requirements
-
-The notebook expects the following tab-separated files to be available in the project root:
-
-```text
-training.csv
-val.csv
-test.csv
-```
-
-These files are not included in the repository. Place them in the root folder before running the notebook.
 
 ## How to Run
 
